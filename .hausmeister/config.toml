@@ -1,0 +1,10 @@
+# How an agent may treat this repository. Keys and defaults: core/config.md in the agentic-engineering package.
+[repo]
+tier = "production"
+default-branch = "main"
+push-default-branch = true
+[identity]
+name = "kakilangit"
+email = "dev@rttf.dev"
+[deploy]
+trigger = ["merge:main", "tag:v*"]
